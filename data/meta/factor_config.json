@@ -1,10 +1,10 @@
 {
   "version": 2,
   "created": "2026-05-08T06:25:53.960573+00:00",
-  "updated": "2026-12-12T02:57:38.948215+00:00",
+  "updated": "2026-12-12T08:21:30.800576+00:00",
   "factors": {
     "momentum_30d": {
-      "weight": 0.125997,
+      "weight": 0.125828,
       "min": 0.0432,
       "max": 0.3,
       "ic_history": [
@@ -565,6 +565,15 @@
           "base": "snapshot_20261204_2324.json",
           "base_schema": 2,
           "n": 365
+        },
+        {
+          "date": "2026-12-12",
+          "ic": -0.2097,
+          "lookback": 7,
+          "asof": "snapshot_20261212_0821.json",
+          "base": "snapshot_20261204_2324.json",
+          "base_schema": 2,
+          "n": 365
         }
       ],
       "enabled": true,
@@ -574,7 +583,7 @@
       "negative_ic_flag": false
     },
     "momentum_7d": {
-      "weight": 0.056365,
+      "weight": 0.056286,
       "min": 0.0259,
       "max": 0.2,
       "ic_history": [
@@ -1135,6 +1144,15 @@
           "base": "snapshot_20261204_2324.json",
           "base_schema": 2,
           "n": 365
+        },
+        {
+          "date": "2026-12-12",
+          "ic": -0.2106,
+          "lookback": 7,
+          "asof": "snapshot_20261212_0821.json",
+          "base": "snapshot_20261204_2324.json",
+          "base_schema": 2,
+          "n": 365
         }
       ],
       "enabled": true,
@@ -1144,7 +1162,7 @@
       "negative_ic_flag": false
     },
     "ath_drawdown": {
-      "weight": 0.164351,
+      "weight": 0.165507,
       "min": 0.03,
       "max": 0.2793,
       "ic_history": [
@@ -1702,6 +1720,15 @@
           "ic": -0.0399,
           "lookback": 7,
           "asof": "snapshot_20261212_0257.json",
+          "base": "snapshot_20261204_2324.json",
+          "base_schema": 2,
+          "n": 365
+        },
+        {
+          "date": "2026-12-12",
+          "ic": -0.0355,
+          "lookback": 7,
+          "asof": "snapshot_20261212_0821.json",
           "base": "snapshot_20261204_2324.json",
           "base_schema": 2,
           "n": 365
@@ -2275,6 +2302,15 @@
           "base": "snapshot_20261204_2324.json",
           "base_schema": 2,
           "n": 365
+        },
+        {
+          "date": "2026-12-12",
+          "ic": 0.1346,
+          "lookback": 7,
+          "asof": "snapshot_20261212_0821.json",
+          "base": "snapshot_20261204_2324.json",
+          "base_schema": 2,
+          "n": 365
         }
       ],
       "enabled": false,
@@ -2285,7 +2321,7 @@
       "disabled_reason": "locked"
     },
     "tvl_mcap": {
-      "weight": 0.13569,
+      "weight": 0.135126,
       "min": 0.05,
       "max": 0.3,
       "ic_history": [
@@ -2846,6 +2882,15 @@
           "base": "snapshot_20261204_2324.json",
           "base_schema": 2,
           "n": 365
+        },
+        {
+          "date": "2026-12-12",
+          "ic": -0.0686,
+          "lookback": 7,
+          "asof": "snapshot_20261212_0821.json",
+          "base": "snapshot_20261204_2324.json",
+          "base_schema": 2,
+          "n": 365
         }
       ],
       "enabled": true,
@@ -2855,7 +2900,7 @@
       "negative_ic_flag": false
     },
     "market_cap_size": {
-      "weight": 0.166759,
+      "weight": 0.166014,
       "min": 0.02,
       "max": 0.225,
       "ic_history": [
@@ -3416,6 +3461,15 @@
           "base": "snapshot_20261204_2324.json",
           "base_schema": 2,
           "n": 365
+        },
+        {
+          "date": "2026-12-12",
+          "ic": -0.0579,
+          "lookback": 7,
+          "asof": "snapshot_20261212_0821.json",
+          "base": "snapshot_20261204_2324.json",
+          "base_schema": 2,
+          "n": 365
         }
       ],
       "enabled": true,
@@ -3430,7 +3484,7 @@
       "max": 0.25,
       "ic_history": [],
       "enabled": false,
-      "degenerate_runs": 62,
+      "degenerate_runs": 63,
       "prior": 0.163113,
       "disabled_reason": "low_coverage"
     },
@@ -3440,12 +3494,12 @@
       "max": 0.2,
       "ic_history": [],
       "enabled": false,
-      "degenerate_runs": 71,
+      "degenerate_runs": 72,
       "prior": 0.07,
       "disabled_reason": "constant"
     },
     "funding_rate": {
-      "weight": 0.031356,
+      "weight": 0.031757,
       "min": 0.0177,
       "max": 0.15,
       "ic_history": [
@@ -4006,6 +4060,15 @@
           "base": "snapshot_20261204_2324.json",
           "base_schema": 2,
           "n": 365
+        },
+        {
+          "date": "2026-12-12",
+          "ic": 0.1059,
+          "lookback": 7,
+          "asof": "snapshot_20261212_0821.json",
+          "base": "snapshot_20261204_2324.json",
+          "base_schema": 2,
+          "n": 365
         }
       ],
       "enabled": true,
@@ -4020,7 +4083,7 @@
       "max": 0.2346,
       "ic_history": [],
       "enabled": false,
-      "degenerate_runs": 62,
+      "degenerate_runs": 63,
       "prior": 0.156369,
       "disabled_reason": "low_coverage"
     }
@@ -5264,5 +5327,5 @@
       "note": "IC 记录加来源标签, 旧记录归档; 权重重置到 2026-10-12 的 prior; 学习规则改为目标权重平滑"
     }
   ],
-  "last_weight_update_asof": "snapshot_20261212_0257.json"
+  "last_weight_update_asof": "snapshot_20261212_0821.json"
 }
