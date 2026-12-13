@@ -12,259 +12,259 @@
   "pages_missing": [],
   "unmatched": [],
   "stats": {
-    "avg_return": 0.024,
-    "median_return": 0.042,
-    "win_rate": 0.57,
+    "avg_return": 0.0397,
+    "median_return": 0.0444,
+    "win_rate": 0.6,
     "best_coin": "FIGHT",
-    "best_return": 0.4911,
+    "best_return": 0.6988,
     "worst_coin": "FF",
-    "worst_return": -0.4847
+    "worst_return": -0.4855
   },
-  "vs_btc": -0.0764,
+  "vs_btc": -0.0786,
   "btc_entry_missing": false,
   "btc_entry_source": "snapshot",
-  "vs_universe_ew": -0.03,
-  "vs_universe_median": 0.0101,
+  "vs_universe_ew": -0.0235,
+  "vs_universe_median": -0.0001,
   "universe_n": 367,
   "coins": [
     {
       "symbol": "FIGHT",
       "coin_id": "fight-2",
       "old_price": 0.02098689,
-      "new_price": 0.03129354,
-      "return_pct": 0.4911,
+      "new_price": 0.03565302,
+      "return_pct": 0.6988,
       "composite_score": 0.5731
     },
     {
       "symbol": "CAP",
       "coin_id": "cap-4",
       "old_price": 0.085782,
-      "new_price": 0.126788,
-      "return_pct": 0.478,
+      "new_price": 0.126879,
+      "return_pct": 0.4791,
       "composite_score": 0.5899
     },
     {
       "symbol": "BR",
       "coin_id": "bedrock-token",
       "old_price": 0.227425,
-      "new_price": 0.270215,
-      "return_pct": 0.1881,
+      "new_price": 0.269149,
+      "return_pct": 0.1835,
       "composite_score": 0.5361
     },
     {
       "symbol": "MET",
       "coin_id": "meteora",
       "old_price": 0.136684,
-      "new_price": 0.158817,
-      "return_pct": 0.1619,
+      "new_price": 0.16058,
+      "return_pct": 0.1748,
       "composite_score": 0.5591
     },
     {
       "symbol": "IDOL",
       "coin_id": "meet48",
       "old_price": 0.02433911,
-      "new_price": 0.02755794,
-      "return_pct": 0.1322,
+      "new_price": 0.02794347,
+      "return_pct": 0.1481,
       "composite_score": 0.519
-    },
-    {
-      "symbol": "NXM",
-      "coin_id": "nxm",
-      "old_price": 40.26,
-      "new_price": 44.87,
-      "return_pct": 0.1145,
-      "composite_score": 0.5835
-    },
-    {
-      "symbol": "AERO",
-      "coin_id": "aero",
-      "old_price": 0.311597,
-      "new_price": 0.345702,
-      "return_pct": 0.1095,
-      "composite_score": 0.5593
-    },
-    {
-      "symbol": "JST",
-      "coin_id": "just",
-      "old_price": 0.136765,
-      "new_price": 0.151258,
-      "return_pct": 0.106,
-      "composite_score": 0.5628
     },
     {
       "symbol": "SPK",
       "coin_id": "spark-2",
       "old_price": 0.01136352,
-      "new_price": 0.01254076,
-      "return_pct": 0.1036,
+      "new_price": 0.01284877,
+      "return_pct": 0.1307,
       "composite_score": 0.5027
     },
     {
-      "symbol": "SOSO",
-      "coin_id": "sosovalue",
-      "old_price": 0.248788,
-      "new_price": 0.272948,
-      "return_pct": 0.0971,
-      "composite_score": 0.5856
+      "symbol": "NXM",
+      "coin_id": "nxm",
+      "old_price": 40.26,
+      "new_price": 45.45,
+      "return_pct": 0.1289,
+      "composite_score": 0.5835
+    },
+    {
+      "symbol": "JST",
+      "coin_id": "just",
+      "old_price": 0.136765,
+      "new_price": 0.153646,
+      "return_pct": 0.1234,
+      "composite_score": 0.5628
+    },
+    {
+      "symbol": "AERO",
+      "coin_id": "aero",
+      "old_price": 0.311597,
+      "new_price": 0.346861,
+      "return_pct": 0.1132,
+      "composite_score": 0.5593
     },
     {
       "symbol": "OHM",
       "coin_id": "olympus",
       "old_price": 13.36,
-      "new_price": 14.63,
-      "return_pct": 0.0951,
+      "new_price": 14.76,
+      "return_pct": 0.1048,
       "composite_score": 0.5183
+    },
+    {
+      "symbol": "SOSO",
+      "coin_id": "sosovalue",
+      "old_price": 0.248788,
+      "new_price": 0.272296,
+      "return_pct": 0.0945,
+      "composite_score": 0.5856
+    },
+    {
+      "symbol": "LISTA",
+      "coin_id": "lista",
+      "old_price": 0.077689,
+      "new_price": 0.083065,
+      "return_pct": 0.0692,
+      "composite_score": 0.5374
     },
     {
       "symbol": "FOLKS",
       "coin_id": "folks",
       "old_price": 2.23,
-      "new_price": 2.41,
-      "return_pct": 0.0807,
+      "new_price": 2.36,
+      "return_pct": 0.0583,
       "composite_score": 0.5445
     },
     {
       "symbol": "RNT",
       "coin_id": "reental",
       "old_price": 0.342232,
-      "new_price": 0.360107,
-      "return_pct": 0.0522,
+      "new_price": 0.360221,
+      "return_pct": 0.0526,
       "composite_score": 0.5127
     },
     {
       "symbol": "SUN",
       "coin_id": "sun-token",
       "old_price": 0.01250495,
-      "new_price": 0.01310496,
-      "return_pct": 0.048,
+      "new_price": 0.01315586,
+      "return_pct": 0.0521,
       "composite_score": 0.5097
     },
     {
       "symbol": "DODO",
       "coin_id": "dodo",
       "old_price": 0.03295698,
-      "new_price": 0.03436791,
-      "return_pct": 0.0428,
+      "new_price": 0.03416578,
+      "return_pct": 0.0367,
       "composite_score": 0.5572
-    },
-    {
-      "symbol": "LISTA",
-      "coin_id": "lista",
-      "old_price": 0.077689,
-      "new_price": 0.08088,
-      "return_pct": 0.0411,
-      "composite_score": 0.5374
-    },
-    {
-      "symbol": "QRL",
-      "coin_id": "quantum-resistant-ledger",
-      "old_price": 1.75,
-      "new_price": 1.78,
-      "return_pct": 0.0171,
-      "composite_score": 0.5708
     },
     {
       "symbol": "MORPHO",
       "coin_id": "morpho",
       "old_price": 1.29,
-      "new_price": 1.29,
-      "return_pct": 0.0,
+      "new_price": 1.33,
+      "return_pct": 0.031,
       "composite_score": 0.5226
-    },
-    {
-      "symbol": "RITUAL",
-      "coin_id": "ritual",
-      "old_price": 0.058453,
-      "new_price": 0.057757,
-      "return_pct": -0.0119,
-      "composite_score": 0.5012
-    },
-    {
-      "symbol": "ORCA",
-      "coin_id": "orca",
-      "old_price": 1.047,
-      "new_price": 1.024,
-      "return_pct": -0.022,
-      "composite_score": 0.507
     },
     {
       "symbol": "LIT",
       "coin_id": "lighter",
       "old_price": 2.08,
-      "new_price": 2.02,
-      "return_pct": -0.0288,
+      "new_price": 2.09,
+      "return_pct": 0.0048,
       "composite_score": 0.5228
     },
     {
-      "symbol": "SKY",
-      "coin_id": "sky",
-      "old_price": 0.04383107,
-      "new_price": 0.04175922,
-      "return_pct": -0.0473,
-      "composite_score": 0.5524
+      "symbol": "QRL",
+      "coin_id": "quantum-resistant-ledger",
+      "old_price": 1.75,
+      "new_price": 1.75,
+      "return_pct": 0.0,
+      "composite_score": 0.5708
     },
     {
       "symbol": "ETHFI",
       "coin_id": "ether-fi",
       "old_price": 0.373402,
-      "new_price": 0.349638,
-      "return_pct": -0.0636,
+      "new_price": 0.370175,
+      "return_pct": -0.0086,
       "composite_score": 0.5052
+    },
+    {
+      "symbol": "SKY",
+      "coin_id": "sky",
+      "old_price": 0.04383107,
+      "new_price": 0.04329905,
+      "return_pct": -0.0121,
+      "composite_score": 0.5524
+    },
+    {
+      "symbol": "ORCA",
+      "coin_id": "orca",
+      "old_price": 1.047,
+      "new_price": 1.032,
+      "return_pct": -0.0143,
+      "composite_score": 0.507
+    },
+    {
+      "symbol": "RITUAL",
+      "coin_id": "ritual",
+      "old_price": 0.058453,
+      "new_price": 0.055979,
+      "return_pct": -0.0423,
+      "composite_score": 0.5012
     },
     {
       "symbol": "RAIL",
       "coin_id": "railgun",
       "old_price": 1.022,
-      "new_price": 0.943677,
-      "return_pct": -0.0766,
+      "new_price": 0.969461,
+      "return_pct": -0.0514,
       "composite_score": 0.5411
     },
     {
       "symbol": "KNTQ",
       "coin_id": "kinetiq",
       "old_price": 0.194204,
-      "new_price": 0.175027,
-      "return_pct": -0.0987,
+      "new_price": 0.177404,
+      "return_pct": -0.0865,
       "composite_score": 0.5914
     },
     {
       "symbol": "DRV",
       "coin_id": "derive",
       "old_price": 0.332058,
-      "new_price": 0.293595,
-      "return_pct": -0.1158,
+      "new_price": 0.296712,
+      "return_pct": -0.1064,
       "composite_score": 0.6203
     },
     {
       "symbol": "MERL",
       "coin_id": "merlin-chain",
       "old_price": 0.02904145,
-      "new_price": 0.02511472,
-      "return_pct": -0.1352,
+      "new_price": 0.025145,
+      "return_pct": -0.1342,
       "composite_score": 0.5808
     },
     {
       "symbol": "ZAMA",
       "coin_id": "zama",
       "old_price": 0.04551729,
-      "new_price": 0.03742525,
-      "return_pct": -0.1778,
+      "new_price": 0.03753031,
+      "return_pct": -0.1755,
       "composite_score": 0.5835
     },
     {
       "symbol": "UP",
       "coin_id": "unitas",
       "old_price": 0.202779,
-      "new_price": 0.126111,
-      "return_pct": -0.3781,
+      "new_price": 0.126509,
+      "return_pct": -0.3761,
       "composite_score": 0.7385
     },
     {
       "symbol": "FF",
       "coin_id": "falcon-finance-ff",
       "old_price": 0.08092,
-      "new_price": 0.04169662,
-      "return_pct": -0.4847,
+      "new_price": 0.04162964,
+      "return_pct": -0.4855,
       "composite_score": 0.5246
     }
   ]
