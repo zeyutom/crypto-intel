@@ -1,0 +1,265 @@
+{
+  "ok": true,
+  "snapshot_date": "2026-12-14",
+  "snapshot_file": "snapshot_20261214_0126.json",
+  "entry_ts": "2026-12-14T01:26:25.003437+00:00",
+  "synthetic": false,
+  "lookback_days": 7,
+  "graded": 30,
+  "matched_coins": 29,
+  "coverage": 0.9667,
+  "low_coverage": false,
+  "pages_missing": [],
+  "unmatched": [
+    "EDEN"
+  ],
+  "stats": {
+    "avg_return": 0.0353,
+    "median_return": 0.0043,
+    "win_rate": 0.52,
+    "best_coin": "ICNT",
+    "best_return": 0.4467,
+    "worst_coin": "CAP",
+    "worst_return": -0.2771
+  },
+  "vs_btc": 0.0496,
+  "btc_entry_missing": false,
+  "btc_entry_source": "snapshot",
+  "vs_universe_ew": 0.0008,
+  "vs_universe_median": -0.0054,
+  "universe_n": 372,
+  "coins": [
+    {
+      "symbol": "ICNT",
+      "coin_id": "impossible-cloud-network-token",
+      "old_price": 0.340426,
+      "new_price": 0.492492,
+      "return_pct": 0.4467,
+      "composite_score": 0.5645
+    },
+    {
+      "symbol": "DODO",
+      "coin_id": "dodo",
+      "old_price": 0.03457469,
+      "new_price": 0.04374854,
+      "return_pct": 0.2653,
+      "composite_score": 0.5987
+    },
+    {
+      "symbol": "AERO",
+      "coin_id": "aero",
+      "old_price": 0.340822,
+      "new_price": 0.419778,
+      "return_pct": 0.2317,
+      "composite_score": 0.5715
+    },
+    {
+      "symbol": "BR",
+      "coin_id": "bedrock-token",
+      "old_price": 0.271306,
+      "new_price": 0.333591,
+      "return_pct": 0.2296,
+      "composite_score": 0.5729
+    },
+    {
+      "symbol": "RIVER",
+      "coin_id": "river",
+      "old_price": 1.015,
+      "new_price": 1.2,
+      "return_pct": 0.1823,
+      "composite_score": 0.6517
+    },
+    {
+      "symbol": "LISTA",
+      "coin_id": "lista",
+      "old_price": 0.079266,
+      "new_price": 0.093116,
+      "return_pct": 0.1747,
+      "composite_score": 0.5837
+    },
+    {
+      "symbol": "SPK",
+      "coin_id": "spark-2",
+      "old_price": 0.01334017,
+      "new_price": 0.015567,
+      "return_pct": 0.1669,
+      "composite_score": 0.5647
+    },
+    {
+      "symbol": "DRV",
+      "coin_id": "derive",
+      "old_price": 0.302125,
+      "new_price": 0.335199,
+      "return_pct": 0.1095,
+      "composite_score": 0.6318
+    },
+    {
+      "symbol": "RAIL",
+      "coin_id": "railgun",
+      "old_price": 0.974049,
+      "new_price": 1.074,
+      "return_pct": 0.1026,
+      "composite_score": 0.5406
+    },
+    {
+      "symbol": "XVS",
+      "coin_id": "venus",
+      "old_price": 2.08,
+      "new_price": 2.27,
+      "return_pct": 0.0913,
+      "composite_score": 0.5199
+    },
+    {
+      "symbol": "NXM",
+      "coin_id": "nxm",
+      "old_price": 44.77,
+      "new_price": 46.76,
+      "return_pct": 0.0444,
+      "composite_score": 0.6049
+    },
+    {
+      "symbol": "JST",
+      "coin_id": "just",
+      "old_price": 0.153035,
+      "new_price": 0.159833,
+      "return_pct": 0.0444,
+      "composite_score": 0.5786
+    },
+    {
+      "symbol": "SKY",
+      "coin_id": "sky",
+      "old_price": 0.04353061,
+      "new_price": 0.04519007,
+      "return_pct": 0.0381,
+      "composite_score": 0.5176
+    },
+    {
+      "symbol": "GMX",
+      "coin_id": "gmx",
+      "old_price": 7.03,
+      "new_price": 7.14,
+      "return_pct": 0.0156,
+      "composite_score": 0.5389
+    },
+    {
+      "symbol": "FOLKS",
+      "coin_id": "folks",
+      "old_price": 2.35,
+      "new_price": 2.36,
+      "return_pct": 0.0043,
+      "composite_score": 0.5674
+    },
+    {
+      "symbol": "SUN",
+      "coin_id": "sun-token",
+      "old_price": 0.0131797,
+      "new_price": 0.01308493,
+      "return_pct": -0.0072,
+      "composite_score": 0.5315
+    },
+    {
+      "symbol": "GPS",
+      "coin_id": "goplus-security",
+      "old_price": 0.00688724,
+      "new_price": 0.00673534,
+      "return_pct": -0.0221,
+      "composite_score": 0.5361
+    },
+    {
+      "symbol": "FIGHT",
+      "coin_id": "fight-2",
+      "old_price": 0.03730572,
+      "new_price": 0.03634124,
+      "return_pct": -0.0259,
+      "composite_score": 0.5283
+    },
+    {
+      "symbol": "OHM",
+      "coin_id": "olympus",
+      "old_price": 14.61,
+      "new_price": 14.17,
+      "return_pct": -0.0301,
+      "composite_score": 0.5546
+    },
+    {
+      "symbol": "PROS",
+      "coin_id": "pharos-network",
+      "old_price": 0.68806,
+      "new_price": 0.666624,
+      "return_pct": -0.0312,
+      "composite_score": 0.55
+    },
+    {
+      "symbol": "SENT",
+      "coin_id": "sentient",
+      "old_price": 0.02623454,
+      "new_price": 0.02529849,
+      "return_pct": -0.0357,
+      "composite_score": 0.6232
+    },
+    {
+      "symbol": "RNT",
+      "coin_id": "reental",
+      "old_price": 0.360387,
+      "new_price": 0.344211,
+      "return_pct": -0.0449,
+      "composite_score": 0.5239
+    },
+    {
+      "symbol": "IDOL",
+      "coin_id": "meet48",
+      "old_price": 0.02764918,
+      "new_price": 0.02598142,
+      "return_pct": -0.0603,
+      "composite_score": 0.5563
+    },
+    {
+      "symbol": "ELSA",
+      "coin_id": "elsa",
+      "old_price": 0.11404,
+      "new_price": 0.105945,
+      "return_pct": -0.071,
+      "composite_score": 0.6119
+    },
+    {
+      "symbol": "MWC",
+      "coin_id": "mimblewimblecoin",
+      "old_price": 10.48,
+      "new_price": 9.34,
+      "return_pct": -0.1088,
+      "composite_score": 0.5627
+    },
+    {
+      "symbol": "SOSO",
+      "coin_id": "sosovalue",
+      "old_price": 0.273824,
+      "new_price": 0.243943,
+      "return_pct": -0.1091,
+      "composite_score": 0.6223
+    },
+    {
+      "symbol": "TAG",
+      "coin_id": "tagger",
+      "old_price": 0.00081252,
+      "new_price": 0.00071264,
+      "return_pct": -0.1229,
+      "composite_score": 0.5651
+    },
+    {
+      "symbol": "QRL",
+      "coin_id": "quantum-resistant-ledger",
+      "old_price": 1.74,
+      "new_price": 1.43,
+      "return_pct": -0.1782,
+      "composite_score": 0.6082
+    },
+    {
+      "symbol": "CAP",
+      "coin_id": "cap-4",
+      "old_price": 0.12722,
+      "new_price": 0.091961,
+      "return_pct": -0.2771,
+      "composite_score": 0.6225
+    }
+  ]
+}
