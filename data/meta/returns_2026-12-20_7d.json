@@ -1,0 +1,271 @@
+{
+  "ok": true,
+  "snapshot_date": "2026-12-20",
+  "snapshot_file": "snapshot_20261220_2014.json",
+  "entry_ts": "2026-12-20T20:14:30.799510+00:00",
+  "synthetic": false,
+  "lookback_days": 7,
+  "graded": 30,
+  "matched_coins": 30,
+  "coverage": 1.0,
+  "low_coverage": false,
+  "pages_missing": [],
+  "unmatched": [],
+  "stats": {
+    "avg_return": -0.0293,
+    "median_return": -0.0165,
+    "win_rate": 0.27,
+    "best_coin": "SN64",
+    "best_return": 0.1665,
+    "worst_coin": "INIT",
+    "worst_return": -0.2758
+  },
+  "vs_btc": -0.094,
+  "btc_entry_missing": false,
+  "btc_entry_source": "snapshot",
+  "vs_universe_ew": -0.0254,
+  "vs_universe_median": -0.0156,
+  "universe_n": 369,
+  "coins": [
+    {
+      "symbol": "SN64",
+      "coin_id": "chutes",
+      "old_price": 9.31,
+      "new_price": 10.86,
+      "return_pct": 0.1665,
+      "composite_score": 0.6002
+    },
+    {
+      "symbol": "EDGE",
+      "coin_id": "edgex",
+      "old_price": 0.204766,
+      "new_price": 0.230279,
+      "return_pct": 0.1246,
+      "composite_score": 0.6135
+    },
+    {
+      "symbol": "CAP",
+      "coin_id": "cap-4",
+      "old_price": 0.091951,
+      "new_price": 0.102976,
+      "return_pct": 0.1199,
+      "composite_score": 0.6561
+    },
+    {
+      "symbol": "LIT",
+      "coin_id": "lighter",
+      "old_price": 2.52,
+      "new_price": 2.68,
+      "return_pct": 0.0635,
+      "composite_score": 0.7062
+    },
+    {
+      "symbol": "RAY",
+      "coin_id": "raydium",
+      "old_price": 1.28,
+      "new_price": 1.33,
+      "return_pct": 0.0391,
+      "composite_score": 0.6357
+    },
+    {
+      "symbol": "NXM",
+      "coin_id": "nxm",
+      "old_price": 46.65,
+      "new_price": 47.16,
+      "return_pct": 0.0109,
+      "composite_score": 0.7251
+    },
+    {
+      "symbol": "ENA",
+      "coin_id": "ethena",
+      "old_price": 0.128147,
+      "new_price": 0.129306,
+      "return_pct": 0.009,
+      "composite_score": 0.6476
+    },
+    {
+      "symbol": "XVS",
+      "coin_id": "venus",
+      "old_price": 2.27,
+      "new_price": 2.29,
+      "return_pct": 0.0088,
+      "composite_score": 0.6238
+    },
+    {
+      "symbol": "DRV",
+      "coin_id": "derive",
+      "old_price": 0.335149,
+      "new_price": 0.334338,
+      "return_pct": -0.0024,
+      "composite_score": 0.7594
+    },
+    {
+      "symbol": "LDO",
+      "coin_id": "lido-dao",
+      "old_price": 0.220706,
+      "new_price": 0.219907,
+      "return_pct": -0.0036,
+      "composite_score": 0.6167
+    },
+    {
+      "symbol": "YFI",
+      "coin_id": "yearn-finance",
+      "old_price": 1462.4,
+      "new_price": 1456.0,
+      "return_pct": -0.0044,
+      "composite_score": 0.5955
+    },
+    {
+      "symbol": "MERL",
+      "coin_id": "merlin-chain",
+      "old_price": 0.02578643,
+      "new_price": 0.0255191,
+      "return_pct": -0.0104,
+      "composite_score": 0.6098
+    },
+    {
+      "symbol": "SKY",
+      "coin_id": "sky",
+      "old_price": 0.04516094,
+      "new_price": 0.04450407,
+      "return_pct": -0.0145,
+      "composite_score": 0.6778
+    },
+    {
+      "symbol": "BARD",
+      "coin_id": "lombard-protocol",
+      "old_price": 0.085609,
+      "new_price": 0.08431,
+      "return_pct": -0.0152,
+      "composite_score": 0.63
+    },
+    {
+      "symbol": "SOSO",
+      "coin_id": "sosovalue",
+      "old_price": 0.243259,
+      "new_price": 0.239414,
+      "return_pct": -0.0158,
+      "composite_score": 0.6741
+    },
+    {
+      "symbol": "MET",
+      "coin_id": "meteora",
+      "old_price": 0.163071,
+      "new_price": 0.160259,
+      "return_pct": -0.0172,
+      "composite_score": 0.67
+    },
+    {
+      "symbol": "AERO",
+      "coin_id": "aero",
+      "old_price": 0.42051,
+      "new_price": 0.41178,
+      "return_pct": -0.0208,
+      "composite_score": 0.7825
+    },
+    {
+      "symbol": "RAIL",
+      "coin_id": "railgun",
+      "old_price": 1.072,
+      "new_price": 1.045,
+      "return_pct": -0.0252,
+      "composite_score": 0.6969
+    },
+    {
+      "symbol": "BR",
+      "coin_id": "bedrock-token",
+      "old_price": 0.33316,
+      "new_price": 0.32186,
+      "return_pct": -0.0339,
+      "composite_score": 0.7156
+    },
+    {
+      "symbol": "GMX",
+      "coin_id": "gmx",
+      "old_price": 7.14,
+      "new_price": 6.85,
+      "return_pct": -0.0406,
+      "composite_score": 0.6106
+    },
+    {
+      "symbol": "SPK",
+      "coin_id": "spark-2",
+      "old_price": 0.01557013,
+      "new_price": 0.0148471,
+      "return_pct": -0.0464,
+      "composite_score": 0.6811
+    },
+    {
+      "symbol": "LISTA",
+      "coin_id": "lista",
+      "old_price": 0.093319,
+      "new_price": 0.087076,
+      "return_pct": -0.0669,
+      "composite_score": 0.6853
+    },
+    {
+      "symbol": "KNTQ",
+      "coin_id": "kinetiq",
+      "old_price": 0.210712,
+      "new_price": 0.194548,
+      "return_pct": -0.0767,
+      "composite_score": 0.7612
+    },
+    {
+      "symbol": "ETHFI",
+      "coin_id": "ether-fi",
+      "old_price": 0.385972,
+      "new_price": 0.348111,
+      "return_pct": -0.0981,
+      "composite_score": 0.5996
+    },
+    {
+      "symbol": "USELESS",
+      "coin_id": "useless-3",
+      "old_price": 0.133173,
+      "new_price": 0.12008,
+      "return_pct": -0.0983,
+      "composite_score": 0.5995
+    },
+    {
+      "symbol": "MORPHO",
+      "coin_id": "morpho",
+      "old_price": 1.75,
+      "new_price": 1.57,
+      "return_pct": -0.1029,
+      "composite_score": 0.7327
+    },
+    {
+      "symbol": "ZAMA",
+      "coin_id": "zama",
+      "old_price": 0.03407624,
+      "new_price": 0.02959307,
+      "return_pct": -0.1316,
+      "composite_score": 0.6426
+    },
+    {
+      "symbol": "EIGEN",
+      "coin_id": "eigenlayer",
+      "old_price": 0.082306,
+      "new_price": 0.069818,
+      "return_pct": -0.1517,
+      "composite_score": 0.606
+    },
+    {
+      "symbol": "DODO",
+      "coin_id": "dodo",
+      "old_price": 0.04382551,
+      "new_price": 0.03645006,
+      "return_pct": -0.1683,
+      "composite_score": 0.6129
+    },
+    {
+      "symbol": "INIT",
+      "coin_id": "initia",
+      "old_price": 0.329805,
+      "new_price": 0.238856,
+      "return_pct": -0.2758,
+      "composite_score": 0.6255
+    }
+  ]
+}
